@@ -1,3 +1,12 @@
+# Specific Windows Permission Fixes
+.vscode/
+.expo/
+node_modules/
+
+# Native build folders
+android/
+ios/
+
 # Logs
 logs
 *.log
